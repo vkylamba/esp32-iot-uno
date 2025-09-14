@@ -1,0 +1,175 @@
+Info: Backing up file '/Users/macbookpro/temp/esp32-iot-uno/sym-lib-table' to '/Users/macbookpro/temp/esp32-iot-uno/rescue-backup/sym-lib-table-2025-09-07-19-17-10'.
+Info: Backing up file '/Users/macbookpro/temp/esp32-iot-uno/esp32-iot-uno-hw.sch' to '/Users/macbookpro/temp/esp32-iot-uno/rescue-backup/esp32-iot-uno-hw-2025-09-07-19-17-10.sch'.
+Info: Backing up file '/Users/macbookpro/temp/esp32-iot-uno/esp32-iot-uno-hw.kicad_pro' to '/Users/macbookpro/temp/esp32-iot-uno/rescue-backup/esp32-iot-uno-hw-2025-09-07-19-17-10.kicad_pro'.
+Info: Backing up file '/Users/macbookpro/temp/esp32-iot-uno/esp32-iot-uno-hw-cache.lib' to '/Users/macbookpro/temp/esp32-iot-uno/rescue-backup/esp32-iot-uno-hw-cache-2025-09-07-19-17-10.lib'.
+Info: Backing up file '/Users/macbookpro/temp/esp32-iot-uno/esp32-iot-uno-hw.cache.lib' to '/Users/macbookpro/temp/esp32-iot-uno/rescue-backup/esp32-iot-uno-hw.cache-2025-09-07-19-17-10.lib'.
+Info: Backing up file '/Users/macbookpro/temp/esp32-iot-uno/esp32-iot-uno-hw-rescue.lib' to '/Users/macbookpro/temp/esp32-iot-uno/rescue-backup/esp32-iot-uno-hw-rescue-2025-09-07-19-17-10.lib'.
+Info: Backing up file '/Users/macbookpro/temp/esp32-iot-uno/esp32-iot-uno-hw-rescue.dcm' to '/Users/macbookpro/temp/esp32-iot-uno/rescue-backup/esp32-iot-uno-hw-rescue-2025-09-07-19-17-10.dcm'.
+Info: Adding library 'esp32-iot-uno-hw-rescue', file '${KIPRJMOD}/esp32-iot-uno-hw-rescue.lib' to project symbol library table.
+Info: Adding library 'esp-uno', file '${KIPRJMOD}/lib/esp-uno.lib' to project symbol library table.
+Info: Adding library 'w_device', file '${KIPRJMOD}/lib/w_device.lib' to project symbol library table.
+Info: Adding library 'usb_mini_b', file '${KIPRJMOD}/lib/usb_mini_b.lib' to project symbol library table.
+Info: Adding library 'usb-b', file '${KIPRJMOD}/lib/usb-b.lib' to project symbol library table.
+Info: Adding library 'open-project', file '${KIPRJMOD}/lib/open-project.lib' to project symbol library table.
+Info: Adding library 'microsd_spi_cd', file '${KIPRJMOD}/lib/microsd_spi_cd.lib' to project symbol library table.
+Info: Adding library 'microsd_socket', file '${KIPRJMOD}/lib/microsd_socket.lib' to project symbol library table.
+Info: Adding library 'esp32-wrover-v3', file '${KIPRJMOD}/lib/esp32-wrover-v3.lib' to project symbol library table.
+Info: Adding library 'dc-dc', file '${KIPRJMOD}/lib/dc-dc.lib' to project symbol library table.
+Info: Adding library 'MOSFET-P', file '${KIPRJMOD}/lib/MOSFET-P.lib' to project symbol library table.
+Info: Adding library 'MOSFET-N', file '${KIPRJMOD}/lib/MOSFET-N.lib' to project symbol library table.
+Info: Adding library 'ESP8266', file '${KIPRJMOD}/lib/ESP8266.lib' to project symbol library table.
+Info: Adding library 'CP2102', file '${KIPRJMOD}/lib/CP2102.lib' to project symbol library table.
+Info: Adding library 'tom_kicad', file '${KIPRJMOD}/lib/tom_kicad.lib' to project symbol library table.
+Info: Adding library 'tc1264', file '${KIPRJMOD}/lib/tc1264.lib' to project symbol library table.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol LED_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol VCC mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol Crystal_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol D_Schottky_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +5VD mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol ESP32-WROVER-V3 mapped to symbol library 'esp32-wrover-v3'.
+Symbol CP2102 mapped to symbol library 'CP2102'.
+Symbol usb_mini_b mapped to symbol library 'usb_mini_b'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol L_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +5VD mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +5V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol MCP16311-MNY mapped to symbol library 'dc-dc'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol VCC mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol BARREL_JACK mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol D_Schottky_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol D_Zener_Small_ALT mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol D_Zener_Small_ALT mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol D_Zener_Small_ALT mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol SW_PUSH mapped to symbol library 'w_device'.
+Symbol CONN_01X04 mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol SW_PUSH mapped to symbol library 'w_device'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +5V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol CONN_01X06 mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol CONN_01X10 mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol CONN_01X08 mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol CONN_01X08 mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol D_Zener_Small_ALT mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol SD_CARD mapped to symbol library 'microsd_socket'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol D_Zener_Small_ALT mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol D_Zener_Small_ALT mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol Q_NPN_BEC mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol Q_NPN_BEC mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol LED_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +5V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol MCP73831 mapped to symbol library 'open-project'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol BAT mapped to symbol library 'w_device'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol MOSFET-P mapped to symbol library 'MOSFET-P'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol LED_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +3.3V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol R_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol TC1264 mapped to symbol library 'tc1264'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +5V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol C_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol GND mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol MCP601OT mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol D_Schottky_Small mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol VCC mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +5V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol MOSFET-P mapped to symbol library 'MOSFET-P'.
+Symbol VCC mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Symbol +5V mapped to symbol library 'esp32-iot-uno-hw-rescue'.
+Info: Symbol library table mapping complete!
+Info: Created project symbol library table.
+
